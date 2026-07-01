@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1B2E28">
+<title>Kosha — Teaching Repository</title>
+<meta name="description" content="Kosha: unit-wise repository for notes, slides, question banks, assignments, quizzes and links, built for classroom teaching.">
+
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="install-toast" class="toast hidden">
+  <span>Install Kosha on this device for offline, one-tap classroom access.</span>
+  <div class="toast-actions">
+    <button id="install-btn" class="btn btn-amber-solid">Install</button>
+    <button id="install-dismiss" class="btn-ghost">Not now</button>
+  </div>
+</div>
+
+<div id="app" class="app-shell">
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <img src="icons/icon-192.png" alt="" class="brand-mark">
+      <div>
+        <div class="brand-name">Kosha</div>
+        <div class="brand-tag">Teaching Repository</div>
+      </div>
+    </div>
+
+    <button class="btn-block btn-amber" id="new-subject-btn">+ New Subject</button>
+
+    <div class="search-wrap">
+      <input type="text" id="global-search" placeholder="Search everything…" autocomplete="off">
+    </div>
+
+    <nav class="subject-nav" id="subject-nav"><!-- subjects injected --></nav>
+
+    <div class="sidebar-foot">
+      <button class="side-link" id="nav-settings">⚙ Settings &amp; Backup</button>
+      <div class="storage-meter" id="storage-meter"></div>
+    </div>
+  </aside>
+
+  <!-- Mobile top bar -->
+  <div class="mobile-bar">
+    <button id="menu-toggle" class="icon-btn" aria-label="Menu">☰</button>
+    <div class="mobile-title" id="mobile-title">Kosha</div>
+    <button id="mobile-search-toggle" class="icon-btn" aria-label="Search">⌕</button>
+  </div>
+  <div class="mobile-search hidden" id="mobile-search">
+    <input type="text" id="mobile-search-input" placeholder="Search everything…" autocomplete="off">
+  </div>
+
+  <div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+  <!-- Main content -->
+  <main class="main-view" id="main-view">
+    <!-- views injected here -->
+  </main>
+</div>
+
+<!-- Fullscreen presentation overlay -->
+<div id="present-overlay" class="present-overlay hidden"></div>
+
+<!-- Generic modal -->
+<div id="modal-root"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script src="db.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Kosha — Teaching Repository",
+  "short_name": "Kosha",
+  "description": "Unit-wise repository for notes, slides, question banks, assignments, quizzes and links — built for classroom teaching.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1B2E28",
+  "theme_color": "#1B2E28",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
